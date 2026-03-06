@@ -1,0 +1,114 @@
+/*   selector {
+        propiedad: valor;
+}
+
+tipos de selectores: etiquetas, class y ID
+*/
+
+/*reset CSS elimina esos estilos predeterminados, asegurando que el diseño parta desde 
+una base uniforme. */
+* { 
+ margin: 0; 
+ padding: 0; 
+ box-sizing: border-box; 
+} 
+
+header {
+    background-color:lightgray;
+    text-align: center;
+}
+footer{
+    background-color: lightgray;
+}
+
+/* ruta de especificidad  */
+header nav ul li{
+    list-style-type: none;
+    display: inline;
+   
+}
+header nav ul li a{
+    text-decoration: none; 
+    color:darkolivegreen
+}
+header h1{
+    text-align: center;
+    font-family:cursive;
+    color:blueviolet
+}
+header h3{
+    text-align: center;
+    font-family:cursive;
+    color:blueviolet
+}
+
+/* estilos de main  */
+
+main{
+    height: 70vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    /* grid-template-rows: repeat(2, 35%); */
+    gap: 1rem;
+    padding: 1.2rem;
+    align-content: center;
+}
+main .textos {
+    display: flex;          /* Activa el modo Flexbox */
+  flex-direction: column; /* Alinea los h2 en columna (uno abajo de otro) */
+  justify-content: center;/* Centra verticalmente (si el div tiene altura) */
+  align-items: center;    /* Centra horizontalmente */
+  text-align: center;     /* Asegura que el texto dentro del h2 esté centrado */
+  min-height: 300px;      /* Solo para que notes el centrado vertical */
+  border: 2px solid #ccc;
+  gap: 1rem;
+
+}
+main div img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* object-position: top;  */
+}
+
+.titulo {
+    font-family: cursive;
+}
+
+main .textos .contacto {
+    background-color:rgb(149, 133, 218);
+    color: whitesmoke;
+    display: inline-block;
+    margin-top: 20px;
+    padding: 5px 10px;
+}
+
+main .textos .contacto:hover{
+    color: black;
+    text-decoration: underline;
+}
+
+footer div{
+    display: inline-flex; 
+    /* justify-content: space-between; */
+    padding-top: 0.5rem; 
+    padding-left: 1rem;
+    padding-right: 1rem;
+    gap:2rem;
+   
+}
+
+footer p{
+    text-align: center;
+}
+
+
+
+/* estilos para tablet y desktop */
+@media (min-width: 768px){
+    
+    main{
+        grid-template-columns: repeat(2, 1fr);
+        /* grid-template-rows: repeat(2, 40%); */
+    }
+}
