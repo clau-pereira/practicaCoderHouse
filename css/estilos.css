@@ -45,8 +45,8 @@ header h3{
 /* estilos de main  */
 
 main{
-    height: 70vh;
     display: grid;
+    min-height: 70vh;
     grid-template-columns: 1fr;
     /* grid-template-rows: repeat(2, 35%); */
     gap: 1rem;
@@ -64,11 +64,16 @@ main .textos {
   gap: 1rem;
 
 }
-main div img{
+/* main div img{
     width: 100%;
     height: 100%;
     object-fit: cover;
     /* object-position: top;  */
+} */
+
+.carousel-item img {
+    height: 400px;
+     object-fit: cover; 
 }
 
 .titulo {
@@ -110,5 +115,9 @@ footer p{
     main{
         grid-template-columns: repeat(2, 1fr);
         /* grid-template-rows: repeat(2, 40%); */
+    }
+    .carousel-item img {
+        height: 400px;
+        object-fit: cover;
     }
 }
